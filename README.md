@@ -1,5 +1,5 @@
 # Portfolio
-All the games I have made from day one and some projects on the side that I worked on but never took further. It's weird that I never finish my personal projects but put my all into other people's projects
+All the games I have made from day one and some projects on the side that I worked on but never took further. It's weird that I never finish my personal projects but put my all into other people's projects. I 
 
 This is an online schedule planner that can be accessed by two people 
 https://github.com/AneleM23/free-to-meet/tree/main
@@ -24,3 +24,18 @@ https://github.com/AneleM23/Game-Design-4---Farm-Prototype
 
 Developed this game further, and it got my gaming studio nominated for the Fakugesi Awards in 2025
 https://github.com/AneleM23/FINAL-DAP-EXAM
+
+This is a bus game inspired by the drafting mobile games
+https://github.com/DoomerCoder01/GameDesign-4---Bus-Game-
+
+This game was inspired by BroForce; we worked on it for our game jam but never really finished it
+https://github.com/AneleM23/Game---Zombie
+
+This is the game I worked on with my students at Tshimologong for their gamification project
+https://github.com/Mogomotsi-2/Delivery-Dash
+
+Did a PacMan clone back in ungergrad
+https://github.com/SeeratSalim/FinalPacManBrotato  or https://github.com/MalakaiBraam/Demo-Group-8-PacMan
+
+Did a SuperMario clone during my undergrad
+https://github.com/SeeratSalim/WSOA3004A_CloneGame2_Assignment2
