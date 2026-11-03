@@ -19,5 +19,8 @@ https://github.com/AneleM23/PoetryZoneStuff
 Don't mind the title; I tried making a racing game using c#
 https://github.com/AneleM23/Racing_Game_Machine_Learning_Game
 
-Worrked on those farm games we usually see as ads
+Worked on those farm games we usually see as ads
 https://github.com/AneleM23/Game-Design-4---Farm-Prototype
+
+Developed this game further, and it got my gaming studio nominated for the Fakugesi Awards in 2025
+https://github.com/AneleM23/FINAL-DAP-EXAM
