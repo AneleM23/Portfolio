@@ -47,8 +47,8 @@ PacMan clones [PacMan](https://github.com/SeeratSalim/FinalPacManBrotato)
 Super Mario clones · [Mario](https://github.com/SeeratSalim/WSOA3004A_CloneGame2_Assignment2)
 
 **7. Some of my work**
-- [Playthroughs](https://drive.google.com/drive/folders/YOUR-PLAYTHROUGHS-ID)
-- [Unpublished work](https://drive.google.com/drive/folders/YOUR-PUBLISHED-ID)
-- [Drawings](https://drive.google.com/drive/folders/YOUR-DRAWINGS-ID)
+- [Playthroughs](https://drive.google.com/drive/folders/1JZjWvceZKbqGfii5ga5GorNJFkHNwfTy?usp=sharing)
+- [Unpublished work](https://drive.google.com/drive/folders/1a1vRBDwItsScEOOl8tP0QKkhgDiNbxCR?usp=sharing)
+- [Drawings](https://drive.google.com/drive/folders/1bFH3y-Qw0ibNHf2rhDP7M8Eyo7nxReuf?usp=sharing)
 - [3D models](https://drive.google.com/drive/folders/1ow7GxBbh9JuMWjH8pcG6wdr0Ve50ludx?usp=sharing)
 - [Writing portfolio](https://2375681.wixsite.com/pages-by-anele--a-wr)
