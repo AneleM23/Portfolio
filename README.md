@@ -7,52 +7,48 @@ I rarely finish my own side projects, but I put everything into the ones I build
 
 **1. FINAL-DAP-EXAM**
 https://github.com/AneleM23/FINAL-DAP-EXAM
+
 Developed further with Black Plague Studios, and nominated at the **Fakugesi Awards 2025**.
-Role: Project Lead & Programmer · *Engine:* Unity / C#
+
+Role: Project Lead & Programmer 
+
+Engine: Unity / C#
 
 **2. PoetryZoneStuff**
 https://github.com/AneleM23/PoetryZoneStuff
+
 A poetry-infused game where players learn something while they play.
+
 Role: Project Manager, designer, writer& programmer
 
 **3. Delivery-Dash**
 https://github.com/Mogomotsi-2/Delivery-Dash
+
 Built with my students at Tshimologong for their gamification project.
+
 Role: mentor and lead developer
 
-This is an online schedule planner that can be accessed by two people 
-https://github.com/AneleM23/free-to-meet/tree/main
-
-With the help of my fellow peers, I plan on making this adaptive (AI) tutor a project for my PhD
-https://github.com/AneleM23/wits-adaptive-tutor
-
-Block Master is still in development
-https://github.com/AneleM23/The-Block---Master-s-project
-
-Worked on this game during the last campus game jam I attended
-https://github.com/AneleM23/SA-GAME-JAM
-
-This was a poetry-infused game where players learnt about a thing or two
-https://github.com/AneleM23/PoetryZoneStuff
-
-Don't mind the title; I tried making a racing game using c#
-https://github.com/AneleM23/Racing_Game_Machine_Learning_Game
-
-Worked on those farm games we usually see as ads
-https://github.com/AneleM23/Game-Design-4---Farm-Prototype
+**4. In development**
+- [Block Master](https://github.com/AneleM23/The-Block---Master-s-project) – one-line pitch
+- [wits-adaptive-tutor](https://github.com/AneleM23/wits-adaptive-tutor) – an adaptive AI tutor, planned as my PhD project
+- [free-to-meet](https://github.com/AneleM23/free-to-meet) – schedule planner for two people
 
 
-This is a bus game inspired by the drafting mobile games
-https://github.com/DoomerCoder01/GameDesign-4---Bus-Game-
+**5. Game jams and prototypes**
+- [SA-GAME-JAM](https://github.com/AneleM23/SA-GAME-JAM) – campus game jam entry
+- [Game---Zombie](https://github.com/AneleM23/Game---Zombie) – BroForce-inspired, never finished
+- [Farm Prototype](https://github.com/AneleM23/Game-Design-4---Farm-Prototype) – ad-style farm game
+- [Bus Game](https://github.com/DoomerCoder01/GameDesign-4---Bus-Game-) – inspired by drafting mobile games
+- [Racing game](https://github.com/AneleM23/Racing_Game_Machine_Learning_Game) – C# racer (ignore the repo name)
 
-This game was inspired by BroForce; we worked on it for our game jam but never really finished it
-https://github.com/AneleM23/Game---Zombie
+**6. Undergrad work**
+PacMan clones [PacMan](https://github.com/SeeratSalim/FinalPacManBrotato)
 
-This is the game I worked on with my students at Tshimologong for their gamification project
-https://github.com/Mogomotsi-2/Delivery-Dash
+Super Mario clones · [Mario](https://github.com/SeeratSalim/WSOA3004A_CloneGame2_Assignment2)
 
-Did a PacMan clone back in ungergrad
-https://github.com/SeeratSalim/FinalPacManBrotato  or https://github.com/MalakaiBraam/Demo-Group-8-PacMan
-
-Did a SuperMario clone during my undergrad
-https://github.com/SeeratSalim/WSOA3004A_CloneGame2_Assignment2
+**7. Some of my work**
+- [Playthroughs](https://drive.google.com/drive/folders/YOUR-PLAYTHROUGHS-ID)
+- [Unpublished work](https://drive.google.com/drive/folders/YOUR-PUBLISHED-ID)
+- [Drawings](https://drive.google.com/drive/folders/YOUR-DRAWINGS-ID)
+- [3D models](https://drive.google.com/drive/folders/YOUR-3D-ID)
+- [Writing portfolio](https://2375681.wixsite.com/pages-by-anele--a-wr)
