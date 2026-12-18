@@ -3,18 +3,19 @@
 Games, prototypes, and design work by Anele Mzaza.
 I rarely finish my own side projects, but I put everything into the ones I build with other people. This is a record of both.
 
-**# Featured**
-1. FINAL-DAP-EXAM
+**Featured**
+
+**1. FINAL-DAP-EXAM**
 https://github.com/AneleM23/FINAL-DAP-EXAM
 Developed further with Black Plague Studios, and nominated at the **Fakugesi Awards 2025**.
 Role: Project Lead & Programmer · *Engine:* Unity / C#
 
-2. PoetryZoneStuff
+**2. PoetryZoneStuff**
 https://github.com/AneleM23/PoetryZoneStuff
 A poetry-infused game where players learn something while they play.
 Role: Project Manager, designer, writer& programmer
 
-3. Delivery-Dash
+**3. Delivery-Dash**
 https://github.com/Mogomotsi-2/Delivery-Dash
 Built with my students at Tshimologong for their gamification project.
 Role: mentor and lead developer
